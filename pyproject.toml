@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "event-market-arbitrage"
+version = "0.1.0"
+description = "Research-grade Kalshi event-market mispricing and arbitrage scanner"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{name = "Syed Yalman Haider Jaffri"}]
+dependencies = [
+  "requests>=2.32",
+  "pydantic>=2.8",
+  "PyYAML>=6.0",
+  "rich>=13.8",
+  "pandas>=2.2",
+  "streamlit>=1.38",
+  "cryptography>=43.0",
+  "websockets>=13.0",
+  "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.3", "ruff>=0.6", "mypy>=1.11"]
+
+[project.scripts]
+event-arb = "event_arb.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100

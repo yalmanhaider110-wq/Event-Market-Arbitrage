@@ -1,0 +1,16 @@
+rest_base_url: https://external-api.kalshi.com/trade-api/v2
+ws_url: wss://external-api-ws.kalshi.com/trade-api/ws/v2
+request_timeout_seconds: 10
+max_markets: 500
+orderbook_depth: 0
+min_net_edge_dollars: 0.005
+min_executable_contracts: 1
+fee:
+  taker_rate: 0.07
+  maker_rate: 0.0175
+  rounding_increment: 0.01
+  use_maker_fee: false
+  market_taker_rate_overrides: {}
+storage:
+  opportunities_path: results/opportunities.csv
+  snapshots_path: data/orderbook_snapshots.jsonl

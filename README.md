@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/34864100/README.md)
 # Event Market Arbitrage
 
 A research-grade, read-only **Kalshi event-market mispricing and arbitrage scanner** built for quantitative-finance recruiting.

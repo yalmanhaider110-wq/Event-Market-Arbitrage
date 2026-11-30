@@ -1,0 +1,19 @@
+# Only mark a basket as exhaustive=true when you have verified the market rules.
+# The engine deliberately refuses to call a merely mutually-exclusive set an arbitrage.
+
+baskets:
+  - name: Example exhaustive outcome basket
+    tickers:
+      - EXAMPLE-OUTCOME-A
+      - EXAMPLE-OUTCOME-B
+      - EXAMPLE-OUTCOME-C
+    exhaustive: true
+    verified_rules_note: "Exactly one of these contracts resolves YES under the event rules."
+
+# If A implies B, then P(A) <= P(B).
+# Example: temperature > 90 implies temperature > 85.
+implications:
+  - name: Example threshold relation
+    antecedent: EXAMPLE-GT90
+    consequent: EXAMPLE-GT85
+    verified_rules_note: "Same source, date, geography and settlement definition."
